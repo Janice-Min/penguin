@@ -353,3 +353,6 @@ body:not([data-page="index"]) .music-card[data-state="idle"] .music-cover{displa
 }
 @media(prefers-reduced-motion:reduce){.cloud:not([style*="--rest"]){display:none}}
 @media print{.penguin-sky,.penguin-yard,.footer-walk{display:none!important}}
+
+/* Space between consecutive result paragraphs on detail pages (results can be a list of paragraphs) */
+.detail-body section>h2~p+p{margin-top:16px}
